@@ -1,0 +1,142 @@
+
+
+:root{
+    --bg-color: #080808;
+    --bd-color: #070619;
+    --border-bg: #0018ff;
+    --gold: #e8b500;
+    --white:#ffffff;
+}
+
+body{
+    background: var(--bg-color);
+    color: var(--white);
+}
+
+input[type="text"]{
+  display: block;
+  width: 90%;
+  min-height: 42px;
+  margin: 10px auto 16px;
+  padding: 10px;
+  color: var(--white);
+  background: #080808;
+  border: 2px solid var(--border-bg);
+  border-radius: 5px;
+  font: inherit;
+  font-size: 50px;
+  font-weight: bolder;
+  text-align: right;
+}
+
+#h1{
+    text-align: right;
+}
+
+#calc{
+    width: min(80%, 450px);
+    height: 450px;
+    margin: 35px auto;
+    padding: 24px;
+    background: var(--bd-color);
+    border: 1px solid var(--border-bg);
+    border-radius: 12px;
+    margin-top: 50px;
+}
+
+.button_ac,
+.button_del{
+  width: 49%;
+  min-height: 55px;
+  background: var(--bd-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 10px 0px 1px;
+}
+
+.button_0,
+.button_d,
+.button_zz,
+.button_mu{
+  width: 21%;
+  min-height: 55px;
+  background: var(--bd-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 10px 4px 16px;
+  
+}
+
+.button_9,
+.button_8,
+.button_7,
+.button_p{
+  width: 21%;
+  min-height: 55px;
+  background: var(--bd-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 10px 4px 16px;
+}
+
+
+.button_6,
+.button_5,
+.button_4,
+.button_m{
+  width: 21%;
+  min-height: 55px;
+  background: var(--bd-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 10px 4px 16px;
+}
+
+
+
+.button_3,
+.button_2,
+.button_1,
+.button_di{
+  width: 21%;
+  min-height: 55px;
+  background: var(--bd-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 10px 4px 16px;
+}
+
+.button_pe,
+.button_bl,
+.button_br,
+.button_e{
+  width: 21%;
+  min-height: 55px;
+  background: var(--bd-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 10px 4px 16px;
+}
+ button:hover{
+    color: var(--gold);
+    background: var(--bd-color);
+
+}
